@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Panel Minecraft</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main id="login" class="card narrow hidden">
+  <h1>⛏️ Panel Minecraft</h1>
+  <form id="loginForm">
+    <input type="password" id="pw" placeholder="Mot de passe" autocomplete="current-password" required>
+    <button class="btn primary" type="submit">Se connecter</button>
+    <p id="loginErr" class="err"></p>
+  </form>
+</main>
+
+<div id="app" class="hidden">
+  <aside class="side">
+    <div class="brand">⛏️ <span>Mon serveur</span></div>
+    <nav id="nav">
+      <a href="#/home" data-page="home"><i>🏠</i><span>Accueil</span></a>
+      <a href="#/players" data-page="players"><i>👥</i><span>Joueurs</span></a>
+      <a href="#/options" data-page="options"><i>⚙️</i><span>Options</span></a>
+      <a href="#/worlds" data-page="worlds"><i>🌍</i><span>Mondes</span></a>
+      <a href="#/versions" data-page="versions"><i>📦</i><span>Versions</span></a>
+      <a href="#/mods" data-page="mods"><i>🧩</i><span>Mods</span></a>
+    </nav>
+    <div class="side-foot">
+      <div id="sideBadge" class="badge small offline">Hors ligne</div>
+      <button id="logout" class="btn ghost small">Déconnexion</button>
+    </div>
+  </aside>
+
+  <main class="content">
+    <div id="taskbar" class="taskbar hidden"></div>
+    <div id="page"></div>
+  </main>
+</div>
+
+<dialog id="dlg"><form method="dialog" id="dlgForm"></form></dialog>
+<div id="toasts"></div>
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+node_modules/
+minecraft/
+backups/
+.env
+.env.*
+!.env.example
+*.log
+*.tmp
+.vscode/
+.idea/
+.DS_Store
